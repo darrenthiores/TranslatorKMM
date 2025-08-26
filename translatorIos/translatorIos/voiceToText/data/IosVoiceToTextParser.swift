@@ -61,6 +61,24 @@ class IosVoiceToTextParser: VoiceToTextParser, ObservableObject {
         
         audioSession = AVAudioSession.sharedInstance()
         
+        do {
+            try self.audioSession?.setCategory(
+                .playAndRecord,
+                mode: .spokenAudio,
+                options: .duckOthers
+            )
+            
+            try self.audioSession?.setActive(
+                true,
+                options: .notifyOthersOnDeactivation
+            )
+        } catch {
+            self.updateState(
+                error: error.localizedDescription,
+                isSpeaking: false
+            )
+        }
+        
         self.requestPermission { [weak self] in
             self?.audioBufferRequest = SFSpeechAudioBufferRecognitionRequest()
             
@@ -100,17 +118,6 @@ class IosVoiceToTextParser: VoiceToTextParser, ObservableObject {
             self?.audioEngine?.prepare()
             
             do {
-                try self?.audioSession?.setCategory(
-                    .playAndRecord,
-                    mode: .spokenAudio,
-                    options: .duckOthers
-                )
-                
-                try self?.audioSession?.setActive(
-                    true,
-                    options: .notifyOthersOnDeactivation
-                )
-                
                 self?.micObserver.startObserving()
                 
                 try self?.audioEngine?.start()
@@ -123,8 +130,8 @@ class IosVoiceToTextParser: VoiceToTextParser, ObservableObject {
                             powerRatio: ratio
                         )
                     }
-                
-            } catch {
+            }
+            catch {
                 self?.updateState(
                     error: error.localizedDescription,
                     isSpeaking: false

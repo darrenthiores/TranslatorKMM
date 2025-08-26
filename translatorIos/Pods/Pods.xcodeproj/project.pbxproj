@@ -9,9 +9,10 @@
 /* Begin PBXAggregateTarget section */
 		8777C9F6889E59EFFD631D80AEE9048B /* shared */ = {
 			isa = PBXAggregateTarget;
-			buildConfigurationList = 8349D8E2EC974421A14EF8ABFF6AD6DC /* Build configuration list for PBXAggregateTarget "shared" */;
+			buildConfigurationList = B999BD58A146737F72CA68509B0BCE77 /* Build configuration list for PBXAggregateTarget "shared" */;
 			buildPhases = (
-				BEA8885189D408D600647BDC228A6A20 /* [CP-User] Build shared */,
+				11F372A9E68C08375C21A8D47B3CDB02 /* [CP-User] Build shared */,
+				35C7D8836447FEC746DA683E14000153 /* [CP] Copy dSYMs */,
 			);
 			dependencies = (
 			);
@@ -20,13 +21,13 @@
 /* End PBXAggregateTarget section */
 
 /* Begin PBXBuildFile section */
-		5E9003731E88DF4448FD9911400B964B /* Pods-translatorIos-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = FA2C663B98C95313DD44568C0CC9776F /* Pods-translatorIos-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		64260F1B3F40C04C4012A0A0A09F28D2 /* Pods-translatorIos-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 929018F96135F7E6DB3DB43F13730AF8 /* Pods-translatorIos-dummy.m */; };
-		89C76D21B524AD79BFC7E08D394BFCA3 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */; };
+		61B286EDFC51D3DAC8F7A98410988833 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
+		7AA43D563249CED84704C8F1C25A896E /* Pods-translatorIos-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 929018F96135F7E6DB3DB43F13730AF8 /* Pods-translatorIos-dummy.m */; };
+		B83EA038AF35C5076B345FF6F801274E /* Pods-translatorIos-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = FA2C663B98C95313DD44568C0CC9776F /* Pods-translatorIos-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
-		F363FFF0ECFD05145C0ED5074F3831B7 /* PBXContainerItemProxy */ = {
+		D127981E5DE3E3C9B563DC8B6EFE18B9 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
 			proxyType = 1;
@@ -36,79 +37,62 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		11A9896DB04D16B336746DCD1F30CC63 /* shared.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; path = shared.podspec; sourceTree = "<group>"; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
 		135BF003EE13620E74350AE1092A0F20 /* Pods-translatorIos.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-translatorIos.release.xcconfig"; sourceTree = "<group>"; };
 		15F3E8BF42986CCA32BD50A5B4DF4A0C /* Pods-translatorIos.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-translatorIos.debug.xcconfig"; sourceTree = "<group>"; };
 		218C32CF444BC9DAF32E043185142A83 /* Pods-translatorIos-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-translatorIos-acknowledgements.markdown"; sourceTree = "<group>"; };
 		35A544BF7B9F78D21FE3263B24C09064 /* Pods-translatorIos.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-translatorIos.modulemap"; sourceTree = "<group>"; };
-		4D1476479BE1099FAD2F5AC0115A4C28 /* shared.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = shared.framework; path = build/cocoapods/framework/shared.framework; sourceTree = "<group>"; };
-		73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS14.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
-		8022A131E1A8057863490AC48B67987D /* shared.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = shared.debug.xcconfig; sourceTree = "<group>"; };
-		86F6D1BBBD776607CF8F3F426C5D651E /* shared.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; path = shared.podspec; sourceTree = "<group>"; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		4C2107457398CA9BC5E2CE17FE79D5CC /* shared-copy-dsyms.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "shared-copy-dsyms.sh"; sourceTree = "<group>"; };
+		7B9040BA63B8DF1EA0ACE6889ECA17D8 /* shared.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = shared.debug.xcconfig; sourceTree = "<group>"; };
 		929018F96135F7E6DB3DB43F13730AF8 /* Pods-translatorIos-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-translatorIos-dummy.m"; sourceTree = "<group>"; };
 		938BC869C75290959B7C33DD14FF3B04 /* Pods-translatorIos-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-translatorIos-acknowledgements.plist"; sourceTree = "<group>"; };
 		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
 		B01A7716E67E449086259D2F324B1EE7 /* Pods-translatorIos */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-translatorIos"; path = Pods_translatorIos.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		B239553E21007D04E1BBF588EC9569B4 /* shared.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = shared.release.xcconfig; sourceTree = "<group>"; };
 		B3B984E3A2F922768FE87EB8A7AE768D /* Pods-translatorIos-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-translatorIos-frameworks.sh"; sourceTree = "<group>"; };
+		D14BC905D5B85063713B60B0DDEEB228 /* shared.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = shared.release.xcconfig; sourceTree = "<group>"; };
+		DCF6512D56A589DBDB7B0B13FD18D774 /* shared.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = shared.framework; path = build/cocoapods/framework/shared.framework; sourceTree = "<group>"; };
 		FA2C663B98C95313DD44568C0CC9776F /* Pods-translatorIos-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-translatorIos-umbrella.h"; sourceTree = "<group>"; };
 		FAEF321433BB543D21C92F45030666DB /* Pods-translatorIos-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-translatorIos-Info.plist"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		924AC95877BDC0F7CF4C8F085A9F7342 /* Frameworks */ = {
+		BB7B713DA4968FE2FD810202745DFD21 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				89C76D21B524AD79BFC7E08D394BFCA3 /* Foundation.framework in Frameworks */,
+				61B286EDFC51D3DAC8F7A98410988833 /* Foundation.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		1406BFCBC5BEC85CAD1225D738A23EC9 /* Support Files */ = {
+		2203E5448505AB29144BA700F454DFAC /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
-				8022A131E1A8057863490AC48B67987D /* shared.debug.xcconfig */,
-				B239553E21007D04E1BBF588EC9569B4 /* shared.release.xcconfig */,
+				DCF6512D56A589DBDB7B0B13FD18D774 /* shared.framework */,
 			);
-			name = "Support Files";
-			path = "../translatorIos/Pods/Target Support Files/shared";
-			sourceTree = "<group>";
-		};
-		2A23A25E2591326E8AB01A3A35D21F34 /* shared */ = {
-			isa = PBXGroup;
-			children = (
-				91AE2BDB94E6F6022CCC8B65370A65B4 /* Frameworks */,
-				E9D8B07E0005F6D6F5CBE21F364BDDCC /* Pod */,
-				1406BFCBC5BEC85CAD1225D738A23EC9 /* Support Files */,
-			);
-			name = shared;
-			path = ../../shared;
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 		313FE5FE915A4A924C55AAC02A910D61 /* Development Pods */ = {
 			isa = PBXGroup;
 			children = (
-				2A23A25E2591326E8AB01A3A35D21F34 /* shared */,
+				E068DB9F7C0A3785E64FD6935F387B31 /* shared */,
 			);
 			name = "Development Pods";
 			sourceTree = "<group>";
 		};
-		578452D2E740E91742655AC8F1636D1F /* iOS */ = {
+		3170DB48A21A73CA0ADD151A83C09928 /* Support Files */ = {
 			isa = PBXGroup;
 			children = (
-				73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */,
+				4C2107457398CA9BC5E2CE17FE79D5CC /* shared-copy-dsyms.sh */,
+				7B9040BA63B8DF1EA0ACE6889ECA17D8 /* shared.debug.xcconfig */,
+				D14BC905D5B85063713B60B0DDEEB228 /* shared.release.xcconfig */,
 			);
-			name = iOS;
-			sourceTree = "<group>";
-		};
-		91AE2BDB94E6F6022CCC8B65370A65B4 /* Frameworks */ = {
-			isa = PBXGroup;
-			children = (
-				4D1476479BE1099FAD2F5AC0115A4C28 /* shared.framework */,
-			);
-			name = Frameworks;
+			name = "Support Files";
+			path = "../translatorIos/Pods/Target Support Files/shared";
 			sourceTree = "<group>";
 		};
 		AB009FD9A9C7BB882F0D9A5BF7CE4B5E /* Targets Support Files */ = {
@@ -150,17 +134,36 @@
 		D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
-				578452D2E740E91742655AC8F1636D1F /* iOS */,
+				E4801F62A6B08CD9B5410329F1A18FDE /* iOS */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
 		};
-		E9D8B07E0005F6D6F5CBE21F364BDDCC /* Pod */ = {
+		D26AFBC3F062122B2C9CCCB4BB965837 /* Pod */ = {
 			isa = PBXGroup;
 			children = (
-				86F6D1BBBD776607CF8F3F426C5D651E /* shared.podspec */,
+				11A9896DB04D16B336746DCD1F30CC63 /* shared.podspec */,
 			);
 			name = Pod;
+			sourceTree = "<group>";
+		};
+		E068DB9F7C0A3785E64FD6935F387B31 /* shared */ = {
+			isa = PBXGroup;
+			children = (
+				2203E5448505AB29144BA700F454DFAC /* Frameworks */,
+				D26AFBC3F062122B2C9CCCB4BB965837 /* Pod */,
+				3170DB48A21A73CA0ADD151A83C09928 /* Support Files */,
+			);
+			name = shared;
+			path = ../../shared;
+			sourceTree = "<group>";
+		};
+		E4801F62A6B08CD9B5410329F1A18FDE /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */,
+			);
+			name = iOS;
 			sourceTree = "<group>";
 		};
 		F3BEFB19EA38866F71EBCE4A8471073E /* Products */ = {
@@ -174,11 +177,11 @@
 /* End PBXGroup section */
 
 /* Begin PBXHeadersBuildPhase section */
-		8C24693AA5345C0844A1FA164669B72A /* Headers */ = {
+		92E10E6A4C9C4368488F8D211C5295CF /* Headers */ = {
 			isa = PBXHeadersBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				5E9003731E88DF4448FD9911400B964B /* Pods-translatorIos-umbrella.h in Headers */,
+				B83EA038AF35C5076B345FF6F801274E /* Pods-translatorIos-umbrella.h in Headers */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -187,17 +190,17 @@
 /* Begin PBXNativeTarget section */
 		A76352B51ABC50B1F6C86F674EC2EC58 /* Pods-translatorIos */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = C0009548DD33C2F7DF89312B68CC10E3 /* Build configuration list for PBXNativeTarget "Pods-translatorIos" */;
+			buildConfigurationList = C8D06BF1432201D30A1977FC09B4AC59 /* Build configuration list for PBXNativeTarget "Pods-translatorIos" */;
 			buildPhases = (
-				8C24693AA5345C0844A1FA164669B72A /* Headers */,
-				74C9E314106F576B9537FEEC87D1F48E /* Sources */,
-				924AC95877BDC0F7CF4C8F085A9F7342 /* Frameworks */,
-				2ACD012F997599EF448B91C7DDE1A24C /* Resources */,
+				92E10E6A4C9C4368488F8D211C5295CF /* Headers */,
+				6C45759ADD99429B1550C4DDC3BA9763 /* Sources */,
+				BB7B713DA4968FE2FD810202745DFD21 /* Frameworks */,
+				ED29357B26D5E5AF64A0213DE20F0408 /* Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
-				5A6DEC7DE16531A5C9A90254A46E6815 /* PBXTargetDependency */,
+				3C7C11CB3F73B6A2707B8083E4F1B713 /* PBXTargetDependency */,
 			);
 			name = "Pods-translatorIos";
 			productName = Pods_translatorIos;
@@ -210,8 +213,8 @@
 		BFDFE7DC352907FC980B868725387E98 /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
-				LastSwiftUpdateCheck = 1300;
-				LastUpgradeCheck = 1300;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
 			};
 			buildConfigurationList = 4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */;
 			compatibilityVersion = "Xcode 10.0";
@@ -222,6 +225,8 @@
 				en,
 			);
 			mainGroup = CF1408CF629C7361332E53B88F7BD30C;
+			minimizedProjectReferenceProxies = 0;
+			preferredProjectObjectVersion = 77;
 			productRefGroup = F3BEFB19EA38866F71EBCE4A8471073E /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -233,7 +238,7 @@
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		2ACD012F997599EF448B91C7DDE1A24C /* Resources */ = {
+		ED29357B26D5E5AF64A0213DE20F0408 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -243,7 +248,7 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXShellScriptBuildPhase section */
-		BEA8885189D408D600647BDC228A6A20 /* [CP-User] Build shared */ = {
+		11F372A9E68C08375C21A8D47B3CDB02 /* [CP-User] Build shared */ = {
 			isa = PBXShellScriptBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -253,30 +258,47 @@
 			shellPath = /bin/sh;
 			shellScript = "                if [ \"YES\" = \"$OVERRIDE_KOTLIN_BUILD_IDE_SUPPORTED\" ]; then\n                  echo \"Skipping Gradle build task invocation due to OVERRIDE_KOTLIN_BUILD_IDE_SUPPORTED environment variable set to \"YES\"\"\n                  exit 0\n                fi\n                set -ev\n                REPO_ROOT=\"$PODS_TARGET_SRCROOT\"\n                \"$REPO_ROOT/../gradlew\" -p \"$REPO_ROOT\" $KOTLIN_PROJECT_PATH:syncFramework                     -Pkotlin.native.cocoapods.platform=$PLATFORM_NAME                     -Pkotlin.native.cocoapods.archs=\"$ARCHS\"                     -Pkotlin.native.cocoapods.configuration=\"$CONFIGURATION\"\n";
 		};
+		35C7D8836447FEC746DA683E14000153 /* [CP] Copy dSYMs */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/shared/shared-copy-dsyms-input-files.xcfilelist",
+			);
+			name = "[CP] Copy dSYMs";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/shared/shared-copy-dsyms-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/shared/shared-copy-dsyms.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
 /* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		74C9E314106F576B9537FEEC87D1F48E /* Sources */ = {
+		6C45759ADD99429B1550C4DDC3BA9763 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				64260F1B3F40C04C4012A0A0A09F28D2 /* Pods-translatorIos-dummy.m in Sources */,
+				7AA43D563249CED84704C8F1C25A896E /* Pods-translatorIos-dummy.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
-		5A6DEC7DE16531A5C9A90254A46E6815 /* PBXTargetDependency */ = {
+		3C7C11CB3F73B6A2707B8083E4F1B713 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			name = shared;
 			target = 8777C9F6889E59EFFD631D80AEE9048B /* shared */;
-			targetProxy = F363FFF0ECFD05145C0ED5074F3831B7 /* PBXContainerItemProxy */;
+			targetProxy = D127981E5DE3E3C9B563DC8B6EFE18B9 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
-		14FD0CEBE415E0062A4E09D8A47701E8 /* Debug */ = {
+		456E80FD1E401FEFAD7C27BA64A44059 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			baseConfigurationReference = 15F3E8BF42986CCA32BD50A5B4DF4A0C /* Pods-translatorIos.debug.xcconfig */;
 			buildSettings = {
@@ -290,6 +312,8 @@
 				DYLIB_COMPATIBILITY_VERSION = 1;
 				DYLIB_CURRENT_VERSION = 1;
 				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				INFOPLIST_FILE = "Target Support Files/Pods-translatorIos/Pods-translatorIos-Info.plist";
 				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
 				IPHONEOS_DEPLOYMENT_TARGET = 14.1;
@@ -310,6 +334,24 @@
 				TARGETED_DEVICE_FAMILY = "1,2";
 				VERSIONING_SYSTEM = "apple-generic";
 				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		57F596E254694D046688008AEE01A023 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 7B9040BA63B8DF1EA0ACE6889ECA17D8 /* shared.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.1;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Debug;
 		};
@@ -441,42 +483,7 @@
 			};
 			name = Debug;
 		};
-		A7B4967B71249851CABD6EC29251E481 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = 8022A131E1A8057863490AC48B67987D /* shared.debug.xcconfig */;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CLANG_ENABLE_OBJC_WEAK = NO;
-				IPHONEOS_DEPLOYMENT_TARGET = 14.1;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-				);
-				SDKROOT = iphoneos;
-				TARGETED_DEVICE_FAMILY = "1,2";
-			};
-			name = Debug;
-		};
-		A96D4527F178BD8C0DEB7EE72B9AAE09 /* Release */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = B239553E21007D04E1BBF588EC9569B4 /* shared.release.xcconfig */;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CLANG_ENABLE_OBJC_WEAK = NO;
-				IPHONEOS_DEPLOYMENT_TARGET = 14.1;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-				);
-				SDKROOT = iphoneos;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				VALIDATE_PRODUCT = YES;
-			};
-			name = Release;
-		};
-		EE12A239A391796145864FAA004FB0A4 /* Release */ = {
+		A6EE33A3666033699E4D371E6A71780D /* Release */ = {
 			isa = XCBuildConfiguration;
 			baseConfigurationReference = 135BF003EE13620E74350AE1092A0F20 /* Pods-translatorIos.release.xcconfig */;
 			buildSettings = {
@@ -490,6 +497,8 @@
 				DYLIB_COMPATIBILITY_VERSION = 1;
 				DYLIB_CURRENT_VERSION = 1;
 				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				INFOPLIST_FILE = "Target Support Files/Pods-translatorIos/Pods-translatorIos-Info.plist";
 				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
 				IPHONEOS_DEPLOYMENT_TARGET = 14.1;
@@ -514,6 +523,25 @@
 			};
 			name = Release;
 		};
+		DDD6A5E2D7806EBD33F0415802F406B3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = D14BC905D5B85063713B60B0DDEEB228 /* shared.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.1;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -526,20 +554,20 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		8349D8E2EC974421A14EF8ABFF6AD6DC /* Build configuration list for PBXAggregateTarget "shared" */ = {
+		B999BD58A146737F72CA68509B0BCE77 /* Build configuration list for PBXAggregateTarget "shared" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				A7B4967B71249851CABD6EC29251E481 /* Debug */,
-				A96D4527F178BD8C0DEB7EE72B9AAE09 /* Release */,
+				57F596E254694D046688008AEE01A023 /* Debug */,
+				DDD6A5E2D7806EBD33F0415802F406B3 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		C0009548DD33C2F7DF89312B68CC10E3 /* Build configuration list for PBXNativeTarget "Pods-translatorIos" */ = {
+		C8D06BF1432201D30A1977FC09B4AC59 /* Build configuration list for PBXNativeTarget "Pods-translatorIos" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				14FD0CEBE415E0062A4E09D8A47701E8 /* Debug */,
-				EE12A239A391796145864FAA004FB0A4 /* Release */,
+				456E80FD1E401FEFAD7C27BA64A44059 /* Debug */,
+				A6EE33A3666033699E4D371E6A71780D /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;

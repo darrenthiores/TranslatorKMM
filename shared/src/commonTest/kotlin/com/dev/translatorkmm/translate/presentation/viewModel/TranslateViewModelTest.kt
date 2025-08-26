@@ -42,7 +42,7 @@ class TranslateViewModelTest {
     }
 
     @Test
-    fun `state and history items are properly combined`() = runBlocking {
+    fun stateAndHistoryItemsAreProperlyCombined() = runBlocking {
         viewModel.state.test {
             val initialState = awaitItem()
             assertThat(initialState).isEqualTo(TranslateState())
@@ -77,7 +77,7 @@ class TranslateViewModelTest {
     }
 
     @Test
-    fun `translate success - state properly updated`() = runBlocking {
+    fun translateSuccessAndStateProperlyUpdated() = runBlocking {
         viewModel.state.test {
             awaitItem()
 

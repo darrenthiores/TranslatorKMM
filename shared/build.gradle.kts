@@ -11,6 +11,7 @@ kotlin {
     iosX64()
     iosArm64()
     iosSimulatorArm64()
+    task("testClasses")
 
     cocoapods {
         summary = "Some description for the Shared Module"
@@ -48,7 +49,7 @@ kotlin {
                 implementation(Deps.sqlDelightAndroidDriver)
             }
         }
-        val androidTest by getting
+        // val androidTest by getting
         val iosX64Main by getting
         val iosArm64Main by getting
         val iosSimulatorArm64Main by getting
@@ -77,10 +78,10 @@ kotlin {
 
 android {
     namespace = "com.dev.translatorkmm"
-    compileSdk = 33
+    compileSdk = 34
     defaultConfig {
         minSdk = 23
-        targetSdk = 33
+        targetSdk = 34
     }
 }
 

@@ -8,11 +8,11 @@ plugins {
 
 android {
     namespace = "com.dev.translatorkmm.android"
-    compileSdk = 33
+    compileSdk = 34
     defaultConfig {
         applicationId = "com.dev.translatorkmm.android"
         minSdk = 23
-        targetSdk = 33
+        targetSdk = 34
         versionCode = 1
         versionName = "1.0"
 
